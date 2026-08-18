@@ -1,0 +1,4 @@
+playwright>=1.40
+fpdf2>=2.7
+defusedxml
+fonttools

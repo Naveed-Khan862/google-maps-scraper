@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+wa_profile/
+output/
+build/
+dist/
+*.exe
